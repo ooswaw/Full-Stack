@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "customerId": 1,
+    "items": [
+      {
+        "productId": 1,
+        "name": "Jelly Candle",
+        "quantity": 2,
+        "unitPrice": 18,
+        "lineTotal": 36
+      }
+    ],
+    "subtotal": 36,
+    "shipping": 5,
+    "total": 41
+  }
+]
