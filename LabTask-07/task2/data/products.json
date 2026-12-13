@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Jelly Candle",
+    "desc": "Cold brew coffee with jelly cubes",
+    "price": 18,
+    "tag": "Bestseller",
+    "stock": 28
+  },
+  {
+    "id": 2,
+    "name": "Strawberry Matcha",
+    "desc": "Layered strawberry and matcha latte",
+    "price": 16,
+    "tag": "New",
+    "stock": 30
+  },
+  {
+    "id": 3,
+    "name": "Simple Matcha",
+    "desc": "Iced matcha latte, fresh and green",
+    "price": 15,
+    "stock": 30
+  },
+  {
+    "id": 4,
+    "name": "Heart Shaped",
+    "desc": "Travel tin with a lid, perfect gift",
+    "price": 12,
+    "tag": "Gift pick",
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "name": "Cinnamon Roll",
+    "desc": "Warm bakery scent with frosting top",
+    "price": 20,
+    "tag": "Cozy",
+    "stock": 30
+  },
+  {
+    "id": 6,
+    "name": "Rose Teddy Bear",
+    "desc": "Sculpted rose bear holding a heart",
+    "price": 14,
+    "stock": 30
+  }
+]
